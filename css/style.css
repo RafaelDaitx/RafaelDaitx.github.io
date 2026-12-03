@@ -650,9 +650,9 @@ section[id] { scroll-margin-top: calc(24px - var(--section-pad)); }
 /* ---------- Process ---------- */
 .steps { display: grid; grid-template-columns: repeat(4, 1fr); counter-reset: step; position: relative; }
 .steps::before {
-  content: ""; position: absolute; top: 18px; left: 0; right: 0; height: 1px; background: var(--line);
+  content: ""; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: var(--line);
 }
-.step { position: relative; padding: 0 24px 0 0; }
+.step { position: relative; padding: 28px 24px 0 0; }
 .step__num {
   position: relative; z-index: 1;
   display: inline-grid; place-items: center;
